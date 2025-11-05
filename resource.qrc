@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>build/release/icon.png</file>
+    </qresource>
+</RCC>
